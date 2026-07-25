@@ -11,4 +11,8 @@ class Cat extends Animal{
         this.makeSound();
         super.makeSound();
     }
+    public static void main(String[] args) {
+        Cat c = new Cat();
+        c.main();
+    }
 }
